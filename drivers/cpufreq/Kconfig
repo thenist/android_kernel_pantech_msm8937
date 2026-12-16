@@ -228,7 +228,7 @@ config CPU_INPUT_BOOST_DEVFREQ
 	default ""
 	help
 	  The platform device of a devfreq device (the GPU, as
-	  "1c00000.gpu:525000") whose minimum frequency is raised on input as
+	  "1c00000.gpu:450000") whose minimum frequency is raised on input as
 	  well, through its PM QoS. What a touch has the GPU draw comes in
 	  bursts, which its governor only sees a polling interval later.
 
